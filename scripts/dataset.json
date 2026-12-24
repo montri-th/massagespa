@@ -93,7 +93,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "osm_element_matched",
    "published_point_cited",
@@ -104,10 +103,12 @@
    "host_venue_linked"
   ],
   "hostRole": [
-   "official_host_property_representative"
-  ],
-  "noneRole": [
+   "official_host_property_representative",
    "official_planned_host_property_representative"
+  ],
+  "raw": [
+   "raw_source_latitude",
+   "raw_source_longitude"
   ]
  },
  "venueLinks": [
@@ -132,6 +133,24 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "collected_parent_fallback": "fallback",
+   "needs_decision": "unsettled",
+   "not_found": "none"
+  },
+  "rolePattern": "(?:^|\\. )role=([a-z_]+)",
+  "roles": {
+   "brand_primary": "brand",
+   "shared_chain_banner": "shared_banner",
+   "parent_complex": "parent",
+   "venue_specific": "brand_lockup",
+   "none": "none"
+  },
+  "darkPattern": "surface=dark(?![_a-z])|requires a dark surface",
+  "ownerPattern": "^โลโก้สำรอง: (.+?); ไม่ใช่โลโก้เฉพาะสปา\\."
+ },
  "personLabel": "ร้านนวดและสปา (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a massage, spa or onsen location a primary source lists, hotel and resort spas included — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อจุดบริการนวด สปา หรือออนเซ็นตามรายชื่อของแหล่งหลัก รวมสปาในโรงแรมและรีสอร์ต ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้หรือตัดออก",
@@ -139,7 +158,7 @@
  "limitations": [
   "Listings are source observations (operators' own pages and hotels' own pages), not field-verified operating massage shops and spas.",
   "Coverage is what the research collected, not a census of every one of the massage shops and spas in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
