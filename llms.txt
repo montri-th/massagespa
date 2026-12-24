@@ -1,0 +1,18 @@
+# CityMETER · Massage and Spa
+
+> Massage shops and spas across Thailand by brand, venue and neighbourhood: 385 outlets the research register counts (571 records; 186 under review), 134 distinct brands, 22 provinces, 40 venues and 50 neighbourhoods of the CityMETER central neighbourhood registry. Research data exported 2026-12-24; a public demo, not production.
+
+What one figure means:
+- outlet (สาขา) = one record of the research register that its count rule accepts: One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted. Not a field-verified open shop.
+- brand (แบรนด์) = distinct brand label; a listing without a brand counts as one brand under its own name.
+- point = the source's own point (56), the host complex point the register records (36) or the point of the CityMETER venue the listing names (42). A host or venue point is a reference, never the shop's entrance. 251 outlets have no point: they stay in their province's counts and in the table.
+- neighbourhood (ย่าน) = a draft outline of the CityMETER central neighbourhood registry, as CityMETER · Commercial District publishes it; membership by point-in-polygon; not an administrative boundary.
+- colour = the LDS 0.9.7 count scale, all 41 samples by rank among the values on screen; 0 is a measured zero, never missing.
+- area context = People aged 15–59 in the register of the country or a province over time, read from CityMETER · Administrative Area: context for the area, never a number of customers.
+
+Do not infer sales, footfall, income, demand or market share from shop presence. Figures are fixtures of the export date; recompute from data/shops.json.
+
+- Page: https://montri-th.github.io/massagespa/
+- Method: DATA_METHOD.md
+- Product statement: PRODUCT_STATEMENT.md
+- Data: data/shops.json (meta, rows, centers, brands), data/neighborhoods.geojson, data/provinces.geojson, data/venue-buildings.geojson

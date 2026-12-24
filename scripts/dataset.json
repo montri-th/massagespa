@@ -1,0 +1,147 @@
+{
+ "registryId": "research.TH.massage_spa",
+ "datasetKey": "massageSpa",
+ "datasetName": "CityMETER Massage and Spa Thailand",
+ "nameTh": "ร้านนวด สปา และออนเซ็น",
+ "masterTitle": "CityMETER Massage, Spa & Onsen Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "listed": [
+  {
+   "count_level": [
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_level_reason"
+ ],
+ "segments": [
+  {
+   "key": "day_spa",
+   "th": "ร้านนวดและเดย์สปา",
+   "short": "นวด เดย์สปา",
+   "en": "Massage shops and day spas",
+   "shortEn": "Day spas",
+   "when": [
+    {
+     "segment": [
+      "massage_day_spa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hotel_spa",
+   "th": "สปาในโรงแรมและรีสอร์ต",
+   "short": "สปาโรงแรม",
+   "en": "Hotel and resort spas",
+   "shortEn": "Hotel spas",
+   "when": [
+    {
+     "segment": [
+      "hotel_resort_spa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "onsen",
+   "th": "ออนเซ็น",
+   "short": "ออนเซ็น",
+   "en": "Onsen",
+   "shortEn": "Onsen",
+   "when": [
+    {
+     "segment": [
+      "onsen_spa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wellness",
+   "th": "เวลเนสและเมดิคัลสปา",
+   "short": "เวลเนส",
+   "en": "Wellness and medical spas",
+   "shortEn": "Wellness",
+   "when": [
+    {
+     "segment": [
+      "wellness_med_spa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "รายการอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "osm_element_matched",
+   "published_point_cited",
+   "source_published_role_not_field_verified"
+  ],
+  "host": [
+   "host_place_point",
+   "host_venue_linked"
+  ],
+  "hostRole": [
+   "official_host_property_representative"
+  ],
+  "noneRole": [
+   "official_planned_host_property_representative"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_qualified_named_host_identity",
+    "host_venue_linked",
+    "linked_primary_located_in_evidence",
+    "host_identity_verified_no_selected_point"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "source_qualified_named_host_identity",
+    "host_venue_linked",
+    "linked_primary_located_in_evidence",
+    "host_identity_verified_no_selected_point"
+   ]
+  }
+ ],
+ "personLabel": "ร้านนวดและสปา (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a massage, spa or onsen location a primary source lists, hotel and resort spas included — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อจุดบริการนวด สปา หรือออนเซ็นตามรายชื่อของแหล่งหลัก รวมสปาในโรงแรมและรีสอร์ต ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้หรือตัดออก",
+ "countRuleEn": "One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted.",
+ "limitations": [
+  "Listings are source observations (operators' own pages and hotels' own pages), not field-verified operating massage shops and spas.",
+  "Coverage is what the research collected, not a census of every one of the massage shops and spas in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}

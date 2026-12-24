@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-massage-spa",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Massage and Spa",
+  "repository": "https://github.com/montri-th/massagespa",
+  "liveUrl": "https://montri-th.github.io/massagespa/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/massagespa/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.massage_spa",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "massageSpa (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดร้านนวดและสปาที่นี่ จะอยู่ข้างใคร — see which massage and spa brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 385,
+      "review": 186,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-AC4758F0BC",
+        "CMN-TH-0011",
+        "CMN-TH-4FC0B8E374"
+      ],
+      "names": [
+        "ป่าตอง",
+        "ช่องนนทรี",
+        "ท่าแพ–เมืองเก่าเชียงใหม่"
+      ],
+      "brands": 13,
+      "totalBrands": 134,
+      "outlets": 14,
+      "totalOutlets": 385
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Massage, Spa & Onsen Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "6509be6b35bf48187e132027c0feb076291b23bdcd1d638427aa9417d3abeaaa",
+      "exportedOn": "2026-12-24",
+      "rows": 571
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อจุดบริการนวด สปา หรือออนเซ็นตามรายชื่อของแหล่งหลัก รวมสปาในโรงแรมและรีสอร์ต ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้หรือตัดออก",
+      "en": "One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted."
+    },
+    "files": {
+      "data/shops.json": "31459b37efd118a996140fe5356348b7ac9fc50e9d0e9861e25ebd702411e02b",
+      "data/neighborhoods.geojson": "111d65bdb731487b12cc3e8e5476677d184ab3294e0e86198522cf12408f2ff4",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "b51dedaeaccccd7392bfbe3e3d03be05920df7d46e0f548f38510b0205d3b910",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 571,
+      "listed": 385,
+      "review": {
+        "held": 162,
+        "not_counted": 24
+      },
+      "listedPlaced": 134,
+      "placedBy": {
+        "own": 56,
+        "host": 36,
+        "venue": 42
+      },
+      "brands": 134,
+      "provinces": 22,
+      "venues": 40,
+      "neighbourhoods": 50,
+      "listedInNeighbourhoods": 85,
+      "segments": {
+        "day_spa": 224,
+        "hotel_spa": 123,
+        "onsen": 37,
+        "wellness": 1
+      }
+    },
+    "checkedRange": [
+      "2026-11-03",
+      "2026-11-08"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "population-age-15-59",
+    "kind": "pack",
+    "path": "../administrativearea/data/trend/population-pack/<CODE>.json",
+    "th": "คนอายุ 15–59 ปีในทะเบียน",
+    "en": "People aged 15–59 in the register",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (operators' own pages and hotels' own pages), not field-verified operating massage shops and spas.",
+    "Coverage is what the research collected, not a census of every one of the massage shops and spas in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}
