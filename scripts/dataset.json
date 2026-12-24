@@ -13,6 +13,7 @@
   "store": "outlet_id",
   "brand": "brand_id"
  },
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_level": [
@@ -119,7 +120,8 @@
     "source_qualified_named_host_identity",
     "host_venue_linked",
     "linked_primary_located_in_evidence",
-    "host_identity_verified_no_selected_point"
+    "host_identity_verified_no_selected_point",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
