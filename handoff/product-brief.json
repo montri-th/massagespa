@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-massage-spa",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/massagespa",
   "liveUrl": "https://montri-th.github.io/massagespa/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/massagespa/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -60,18 +60,18 @@
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
       "areas": [
-        "CMN-TH-AC4758F0BC",
         "CMN-TH-X19C4E42927",
+        "CMN-TH-AC4758F0BC",
         "CMN-TH-0010"
       ],
       "names": [
-        "ป่าตอง",
         "ราชประสงค์–ชิดลม",
+        "ป่าตอง",
         "เพลินจิต–วิทยุ"
       ],
-      "brands": 14,
+      "brands": 15,
       "totalBrands": 219,
-      "listings": 21,
+      "listings": 22,
       "totalListings": 571
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -94,11 +94,69 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 56,
+    "passTheCountRule": 47,
+    "confirmedByTheReviewOfPublicTenantRosters": 4,
+    "onTheVenuesReferencePoint": 55,
+    "venues": 43
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        52,
+        56
+      ],
+      "listedInVenue": [
+        43,
+        47
+      ],
+      "venues": [
+        40,
+        43
+      ],
+      "noPoint": [
+        375,
+        371
+      ],
+      "listedNoPoint": [
+        251,
+        247
+      ],
+      "venueMarks": [
+        21,
+        23
+      ],
+      "inHoods": [
+        113,
+        117
+      ],
+      "hoods": [
+        51,
+        53
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 16,
+      "distributorsListOfDealers": 0
+    },
+    "marks": {
+      "marginLeftOut": 22,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 0
+    },
+    "byReview": 4
+  },
   "data": {
     "master": {
       "title": "CityMETER Massage, Spa & Onsen Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "0074be13a8ccab5dd3517249158aa4956f1752ec38fdf85657148487f2132322",
+      "exportSha256": "27907ecbbf6ef60e65090b6bce0c87283de71593f6843193803e80159bf017ab",
       "exportedOn": "2026-12-25",
       "rows": 571
     },
@@ -107,15 +165,15 @@
       "en": "One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted."
     },
     "files": {
-      "data/shops.json": "371950a31930ffc26e98352a49606406f9a4f45eef2c78eebf7fda5c1dfc40c0",
-      "data/neighborhoods.geojson": "df87e7b87462596205430067d3ae952064e10ce3ac5985fe7ed8abc42bb31a0f",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "5514fe6138fc2caf65a5aca403fe4ac8d4d125b2674bcb7aaa5d52a5f6ad14c1",
-      "data/brand-logos.json": "1efed66d44adaab58a701d88a51527a3814e9a353aa92bfa3268b7b8143412f8",
-      "data/venue-logos.json": "213eaa08c1bb8ff398437799d69911c550ad44004e1e4d25166ce738bf476bec",
-      "assets/brand-logos.svg": "6c084f062d1834f184e8c772cc6da92abfcf33419a32bccb739159556bd3c51e",
-      "assets/venue-logos.svg": "a517073ba70b5d7db2735b9075431e5d04d027a477ad711dcd49257fb048e71e",
-      "assets/brand-logos-manifest.json": "38bab681ade53b01ac5f17192bfd13aea4f259dba8d552792d263dc735b9b0a9"
+      "data/shops.json": "3e80aec027eb1e0af72406c23b5a137bd8d3f02bd8f07ac9c566777a97c57c07",
+      "data/neighborhoods.geojson": "1b3308094116c3bcde9b82d64cd14ceb9e62aef5ed15ffd641618bf85ba0b8ca",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "13d9d532bed65d8df96a8049daf0a1dd2c88bec08a9731911fa1a18798c27088",
+      "data/brand-logos.json": "ce89c57734c58e1a26e75bc0d33967242d58efa607bf16287b8fed1432773831",
+      "data/venue-logos.json": "0501ae0de388aa29b4737b5b3b7e0b09029deead9b793a34bafe89bc68129899",
+      "assets/brand-logos.svg": "6975acfd7ea3d6a1b4ca8603f1c9261ccc747bee93f457614921c625f57bdc8e",
+      "assets/venue-logos.svg": "c3b07961094d4feb1ec6b4ae15d89e63e090973de30f81322ba60d1b0399bf07",
+      "assets/brand-logos-manifest.json": "27b291c9a57c9138e40555fbe8fd1c4ac0d070289c83b3d0aaf01485eba49615"
     },
     "counts": {
       "records": 571,
@@ -123,18 +181,18 @@
       "waiting": 186,
       "withProvince": 552,
       "outOfTotals": 0,
-      "placed": 196,
+      "placed": 200,
       "placedBy": {
         "host": 86,
         "own": 59,
-        "venue": 51
+        "venue": 55
       },
       "brands": 219,
       "listedBrands": 134,
       "provinces": 24,
-      "venues": 40,
-      "neighbourhoods": 51,
-      "inNeighbourhoods": 113,
+      "venues": 43,
+      "neighbourhoods": 53,
+      "inNeighbourhoods": 117,
       "segments": {
         "day_spa": 270,
         "hotel_spa": 232,
@@ -174,11 +232,12 @@
         "identity_not_settled": 2,
         "no_file_in_register": 3
       },
-      "spriteBytes": 1554237
+      "marginLeftOut": 22,
+      "spriteBytes": 1572633
     },
     "venues": {
-      "withMark": 21,
-      "of": 40
+      "withMark": 23,
+      "of": 43
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
