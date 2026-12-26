@@ -2,6 +2,10 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.6 — 2026-12-26
+
+- citymeter-shell 0.10.1: the dataset picker lists Non-bank, in Location. No data file changes.
+
 ## 0.3.5 — 2026-12-26
 
 - Open any province, district, subdistrict, shopping centre, neighbourhood or shop and read its market in one section: who is there, the price level, how many shops of the same kind there are, the hours likely to be busy, and how many people it gains or loses by 2030, with the opportunities, obstacles and risks.
