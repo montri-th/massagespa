@@ -1,0 +1,74 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 9,
+ "groups": {
+  "BR-MS-054b39b625203125": {
+   "group": "Siam Wellness Group",
+   "th": "สยามเวลเนสกรุ๊ป",
+   "basis": "official page",
+   "source": "Siam Wellness Group – 56-1 One Report",
+   "url": "https://siamwellnessgroup.com/wp-content/uploads/2025/06/SPA-Annual-Report-From-56-1-One-Report-2022.pdf#page=64"
+  },
+  "BR-MS-06aa45e6bc6fb495": {
+   "group": "KOSÉ Group",
+   "th": "โคเซ่",
+   "basis": "official page",
+   "source": "KOSÉ Holdings",
+   "url": "https://koseholdings.co.jp/en/kose/news/2556/"
+  },
+  "BR-MS-0f8ea52d84606b97": {
+   "group": "Minor International",
+   "th": "ไมเนอร์",
+   "basis": "official page",
+   "source": "Minor Hotels",
+   "url": "https://www.minorhotels.com/en/brands/spa-and-wellness"
+  },
+  "BR-MS-320c8e47b122e4fd": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "travelcommunication.net",
+   "url": "https://travelcommunication.net/hospitality/hotels/centara-opens-spa-cenvaree-with-acron/"
+  },
+  "BR-MS-38f00a3f5b1ace21": {
+   "group": "Marriott International",
+   "th": "แมริออท อินเตอร์เนชั่นแนล",
+   "basis": "official page",
+   "source": "Marriott International",
+   "url": "https://www.marriott.com/en-us/hotels/BKKQP-bangkok-marriott-marquis-queens-park/overview/"
+  },
+  "BR-MS-60940cf969eb69bf": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Plaza Hotel One Report",
+   "url": "https://centel.listedcompany.com/misc/one-report/centel-one-report-2024-en.pdf#page=55"
+  },
+  "BR-MS-6802b9ea058dcecc": {
+   "group": "Deevana Group",
+   "th": "ดีวาน่า กรุ๊ป",
+   "basis": "official page",
+   "source": "Deevana Hotels & Resorts",
+   "url": "https://www.deevanahotels.com/orientalaspa/"
+  },
+  "BR-MS-6c6767a3255c2759": {
+   "group": "Minor International",
+   "th": "ไมเนอร์",
+   "basis": "official page",
+   "source": "Spa Business",
+   "url": "https://www.spaandwellnesscareers.com/industry_news.cfm?codeid=355188"
+  },
+  "BR-MS-866e7075439e5253": {
+   "group": "ONYX Hospitality Group",
+   "th": "ออนิกซ์ ฮอสพิทาลิตี้ กรุ๊ป",
+   "basis": "other page",
+   "source": "dev.hoteliermiddleeast.com",
+   "url": "https://dev.hoteliermiddleeast.com/hme/12863-onyx-hospitality-group-unveils-new-spa-brands"
+  }
+ }
+}
