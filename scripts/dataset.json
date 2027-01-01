@@ -155,14 +155,19 @@
  },
  "personLabel": "ร้านนวดและสปา (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a massage, spa or onsen location a primary source lists, hotel and resort spas included — not a field-verified shopfront",
- "countRuleTh": "นับหนึ่งรายการต่อจุดบริการนวด สปา หรือออนเซ็นตามรายชื่อของแหล่งหลัก รวมสปาในโรงแรมและรีสอร์ต ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้หรือตัดออก",
- "countRuleEn": "One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted.",
+ "countRuleTh": "นับหนึ่งรายการต่อจุดบริการนวด สปา หรือออนเซ็นตามรายชื่อของแหล่งหลัก รวมสปาในโรงแรมและรีสอร์ต ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้หรือตัดออก · ร้านที่มีแต่แผนที่เปิด OpenStreetMap ระบุ นับเมื่อมีคนแก้ข้อมูลร้านนั้นตั้งแต่ปี 2566 และยังไม่ยืนยันว่าเปิดอยู่",
+ "countRuleEn": "One count per massage, spa or onsen location a primary source lists, hotel and resort spas included, with a province; listings the research register holds or removed are not counted. A place only OpenStreetMap names is counted when somebody edited it there since 2023; that it is open is not confirmed.",
  "limitations": [
   "Listings are source observations (operators' own pages and hotels' own pages), not field-verified operating massage shops and spas.",
   "Coverage is what the research collected, not a census of every one of the massage shops and spas in Thailand.",
+  "Places only OpenStreetMap names (read 24 November 2026, © OpenStreetMap contributors, ODbL 1.0) were each looked at for their kind and name; whether they are open is not confirmed, and those nobody edited there since 2023 wait outside the count.",
   "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."
- ]
+ ],
+ "reviewWords": {
+  "open_map_entry_older_than_2023": "held",
+  "second_hand_listing_waits": "held"
+ }
 }
