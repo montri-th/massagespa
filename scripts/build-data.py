@@ -346,6 +346,8 @@ SECOND_HAND = re.compile(r'(?<!with_)secondary|independent_publisher|third_party
 def norm_evidence(row):
     """Where the listing comes from (the master's source_type, else its evidence_status), read into the page's kinds."""
     s = (text(row.get('source_type')) or text(row.get('evidence_status'))).lower()
+    if s == 'openstreetmap':
+        return 'open_map_listed'
     if SECOND_HAND.search(s):
         return 'historical_source_listed' if 'historical' in s else 'partner_directory_listed' if 'partner' in s else 'other_source_listed'
     if 'registry' in s or re.search(r'register(?!ed)', s) or 'licen' in s or 'council' in s or 'government' in s or 'regulator' in s:

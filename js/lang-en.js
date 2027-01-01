@@ -182,6 +182,7 @@ export default {
     'สถานีบริการน้ำมันและจุดพักรถ': 'Service station and rest stop',
     'แหล่งไม่ระบุจังหวัด': 'The source names no province',
     'แหล่งทางการของแบรนด์หรือผู้ให้บริการ': 'The brand’s or the operator’s own source',
+    'แผนที่เปิด OpenStreetMap': 'OpenStreetMap, an open map',
     'ทะเบียนสมาชิกชมรม': 'Association member directory',
     'รายชื่อตัวแทนของผู้ผลิต': 'Manufacturer’s stockist list',
     'หลักฐานเก่า': 'Old evidence',

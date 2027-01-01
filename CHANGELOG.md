@@ -2,6 +2,13 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.11 — 2027-01-01
+
+- 1,703 listings, 1,055 pass the count rule.
+- The round of January adds 1,132 massage and spa places that somebody edited in OpenStreetMap since January 2023 or that a brand lists: 571 → 1,703 records, 385 → 1,055 counted, 200 → 1,363 with a point, 24 → 47 provinces.
+- That a place only the map shows is open has not been checked in the field.
+- citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from.
+
 ## 0.3.10 — 2027-01-01
 
 - Where the page is published its register arrives in parts: the whole country at once, with every point to about a kilometre, and the exact point and the sources of a place when a reader looks at its province.

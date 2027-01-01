@@ -108,6 +108,7 @@ export const EVIDENCE = Object.freeze({
   manufacturer_stockist_listed: 'รายชื่อตัวแทนของผู้ผลิต',
   host_directory_listed: 'รายชื่อร้านของศูนย์การค้า',
   partner_directory_listed: 'รายชื่อร้านค้าของพันธมิตร',
+  open_map_listed: 'แผนที่เปิด OpenStreetMap',
   other_source_listed: 'แหล่งข้อมูลที่ทะเบียนวิจัยอ้าง',
   historical_source_listed: 'หลักฐานเก่า',
 });
