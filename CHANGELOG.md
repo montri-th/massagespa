@@ -2,6 +2,10 @@
 
 Newest first. Figures are listings in the research register on the day it was read, not a count of every shop in Thailand.
 
+## 0.3.12 — 2027-01-01
+
+- citymeter-shell 0.16.0. The menu lists Condo for Sale, Condo for Rent and House for Sale, a link to a condominium or an estate of theirs opens it, and the list of what opens, grows or closes near a place names the place itself “here”. No data file changes.
+
 ## 0.3.11 — 2027-01-01
 
 - 1,703 listings, 1,055 pass the count rule.
